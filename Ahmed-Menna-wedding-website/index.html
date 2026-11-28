@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1c0207">
+  <title>دعوة زفاف احمد خشبه و منه الله كدواني</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <main>
+    <section class="hero">
+      <canvas id="stage" width="1080" height="1920" aria-hidden="true"></canvas>
+      <h1 class="sr-only">بسم الله الرحمن الرحيم. ﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ﴾ نتكرم بدعوتك في حفل زفاف عضو بهيئه الرقابه الاداريه احمد خشبه و منه الله كدواني</h1>
+      <button class="open" type="button" disabled><span>اضغط لفتح الدعوة</span></button>
+      <a class="scroll" href="#hosts" hidden>التفاصيل<i>⌄</i></a>
+    </section>
+    <section class="hosts" id="hosts">
+      <div class="card">
+        <h2 class="honor">يتشرف كلا من</h2>
+        <div class="divider" aria-hidden="true">◆</div>
+        <div class="families">
+          <div class="family"><p>مستشار /</p><p class="host">شريف خشبه</p><p>و حرمه</p></div>
+          <div class="family"><p>اللواء /</p><p class="host">حسن كدواني</p><p>و حرمه</p></div>
+        </div>
+        <div class="divider" aria-hidden="true">◆</div>
+        <p class="hall">فندق الماسه - القاهرة</p>
+      </div>
+      <a class="scroll" href="#details">التفاصيل<i>⌄</i></a>
+    </section>
+    <div id="details">
+      <section class="block">
+        <h2>موعد الحفل</h2>
+        <p class="big" data-date></p>
+        <p class="time">الساعة <span data-time></span></p>
+      </section>
+      <section class="block">
+        <h2>العد التنازلي</h2>
+        <div class="count">
+          <div><strong id="days">--</strong><small>يوم</small></div>
+          <div><strong id="hours">--</strong><small>ساعة</small></div>
+          <div><strong id="minutes">--</strong><small>دقيقة</small></div>
+          <div><strong id="seconds">--</strong><small>ثانية</small></div>
+        </div>
+      </section>
+      <section class="block">
+        <h2>مكان الحفل</h2>
+        <p class="big" data-venue></p><p data-address></p>
+        <a class="gold-button map" target="_blank" rel="noopener">افتح الموقع على خرائط جوجل</a>
+        <button class="again" type="button">إعادة فتح الستارة ↺</button>
+      </section>
+    </div>
+  </main>
+  <div class="doves" aria-hidden="true"></div>
+  <button class="music" type="button" aria-label="تشغيل أو إيقاف الموسيقى" hidden>♫</button>
+  <audio id="music"></audio>
+  <script src="config.js"></script>
+  <script src="flames.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
